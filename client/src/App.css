@@ -1,0 +1,164 @@
+/* Reset so everything covers full screen */
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.logo-circle {
+  width: 50px;
+  height: 50px;
+  background: #ddd;
+  border-radius: 50%;
+}
+
+.logo-text {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 10px;
+  flex: 1;
+}
+
+.college-logo {
+  width: 55px;
+  height: 55px;
+}
+
+/* Full Background */
+.app {
+  min-height: 100vh;   /* full height */
+  width: 100vw;        /* full width */
+  background: linear-gradient(to bottom, #9a56d6, #d19ad6, #d9a679);
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Login Container (Center Alignment) */
+.login-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login Card */
+.login-card {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 40px;
+  border-radius: 12px;
+  width: 420px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+}
+
+/* Title */
+.login-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+/* Form Group */
+.form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Labels aligned left */
+.form-group label {
+  width: 120px;
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+  margin-right: 10px;
+  text-align: right;
+}
+
+/* Input + Dropdown */
+.form-group input,
+.form-group select {
+  flex: 1;
+  padding: 12px 45px 12px 18px;
+  border-radius: 50px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 15px;
+  background: white;
+  font-style: italic;
+  color: #333;
+  box-sizing: border-box;
+}
+
+/* Placeholder */
+.form-group input::placeholder {
+  font-style: italic;
+  color: #777;
+}
+
+/* Dropdown Styling */
+.form-group select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background: white url("data:image/svg+xml;utf8,<svg fill='%23000000' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>") no-repeat;
+  background-position: calc(100% - 15px) center;
+  background-size: 18px;
+}
+
+/* Icons inside inputs */
+.form-group .icon {
+  position: absolute;
+  right: 18px;
+  top: 55%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #666;
+}
+
+/* Forgot password */
+.forgot {
+  text-align: right;
+  margin-bottom: 18px;
+}
+
+.forgot a {
+  font-size: 12px;
+  color: black;
+  text-decoration: none;
+}
+
+/* Login Button */
+.login-btn {
+  background: linear-gradient(to right, #9a56d6, #c44fd6);
+  border: none;
+  padding: 12px 40px;
+  border-radius: 25px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+
+/* Signup Text */
+.signup-text {
+  font-size: 14px;
+  font-style: italic;
+}
+
+.signup-text a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}

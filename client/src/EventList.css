@@ -1,0 +1,104 @@
+/* Page Background */
+.event-page {
+  background: linear-gradient(to bottom, #d19ad6, #d9a679);
+  min-height: 100vh;
+  padding: 30px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* Back Button */
+.back-btn {
+  font-size: 28px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.filters label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.filters select {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  font-size: 14px;
+}
+
+/* Event Container (Grid) */
+.event-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* Event Card */
+.event-card {
+  background: #f7f7f7;
+  border-radius: 10px;
+  border: 1px solid #bbb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 160px;
+  overflow: hidden;
+  transition: 0.2s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Poster Section */
+.poster {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #555;
+  font-size: 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Footer */
+.event-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+}
+
+.event-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Details Button */
+.details-btn {
+  background: #9a56d6;
+  color: white;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.details-btn:hover {
+  background: #7d3fcf;
+}
